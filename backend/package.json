@@ -1,0 +1,33 @@
+{
+  "name": "mearn-blog",
+  "version": "1.0.0",
+  "description": "blog application",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon -r dotenv/config --experimental-json-modules src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/srushh21/MERN-BLOG.git"
+  },
+  "keywords": [
+    "blog",
+    "app"
+  ],
+  "author": "Srushti",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/srushh21/MERN-BLOG/issues"
+  },
+  "homepage": "https://github.com/srushh21/MERN-BLOG#readme",
+  "devDependencies": {
+    "nodemon": "^3.1.10",
+    "prettier": "^3.6.2"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "mongodb": "^6.18.0",
+    "mongoose": "^8.17.0"
+  }
+}

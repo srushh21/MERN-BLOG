@@ -7,6 +7,7 @@ function Register() {
   const [password, setPassword] = useState("");
   const [userImage, setUserImage] = useState(null);
   const navigate = useNavigate();
+  
 
   const handleForm = async (e) => {
     try {
